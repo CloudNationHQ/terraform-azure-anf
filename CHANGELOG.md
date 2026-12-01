@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.1.0](https://github.com/CloudNationHQ/terraform-azure-anf/compare/v2.0.0...v2.1.0) (2026-12-01)
+
+
+### Features
+
+* add missing active_directory properties to netapp account ([#11](https://github.com/CloudNationHQ/terraform-azure-anf/issues/11)) ([894544c](https://github.com/CloudNationHQ/terraform-azure-anf/commit/894544ce03ed293230a384563332ff834fa9218a)), closes [#10](https://github.com/CloudNationHQ/terraform-azure-anf/issues/10)
+
 ## [2.0.0](https://github.com/CloudNationHQ/terraform-azure-anf/compare/v1.0.0...v2.0.0) (2026-09-14)
 
 
